@@ -1,0 +1,18 @@
+[
+ {"id":"tne-01","type":"tne","n":"01","headline":"The cream turtleneck that does the work","label":"Classic cashmere turtleneck"},
+ {"id":"tne-03","type":"tne","n":"03","headline":"A fair isle that isn't trying too hard","label":"The Mila merino crewneck"},
+ {"id":"tne-07","type":"tne","n":"07","headline":"Olive suede reads expensive","label":"The Port suede shoulder bag","fit":"contain","pos":"50%"},
+ {"id":"tne-08","type":"tne","n":"08","headline":"For when a black bag feels too heavy","label":"Le Roseau east/west bag","fit":"contain","pos":"50%"},
+ {"id":"tne-09","type":"tne","n":"09","headline":"One throw and the sofa looks finished","label":"Dorian faux fur throw","fit":"contain","pos":"50%"},
+ {"id":"tne-14","type":"tne","n":"14","headline":"Smoky woods in a gold bottle","label":"Oud Minerale eau de parfum","fit":"contain","pos":"50%"},
+ {"id":"tne-05","type":"tne","n":"05","headline":"The black coat, sorted","label":"Double breasted wool coat","fit":"contain","pos":"50%"},
+ {"id":"tne-12","type":"tne","n":"12","headline":"Every table needs one cake stand","label":"Drift cake stand","fit":"contain","pos":"50%"},
+ {"id":"tne-10","type":"tne","n":"10","headline":"A vase that looks found, not bought","label":"Rosalia ceramic vase","fit":"contain","pos":"50%"},
+ {"id":"tne-01b","type":"tne","n":"01","kicker":"winter uniform","headline":"Cream cashmere goes with everything","label":"Classic cashmere turtleneck"},
+ {"id":"allele-ta","type":"allele","season":"True Autumn","bg":"#7A3E12","palette":["#B5500B","#C4611E","#8B4513","#556B2F","#6B8E23","#B8860B","#8B3A1A","#4A5D23"],
+  "headline":"olive suede, not black leather.","note":"True Autumn's palette trades flat black for olive, chestnut and gold. Same polish, warmer on warm skin.","items":["07","03","14"]},
+ {"id":"allele-sa","type":"allele","season":"Soft Autumn","bg":"#7E6B4F","palette":["#C67C52","#B08968","#9B7F5C","#7A8C5C","#A89268","#8B6F47","#6B5D3F","#C4A574"],
+  "headline":"warm cream, not stark white.","note":"Soft Autumn's palette swaps optic white for oat, taupe and soft moss. Muted reads polished on you.","items":["01","09","10"]},
+ {"id":"allele-ss","type":"allele","season":"Soft Summer","bg":"#5E5262","palette":["#B8A9C9","#C4B5B8","#A89B8C","#8C9B8A","#7A6B7A","#9B8B7A","#6B5D6B","#A89B9B"],
+  "headline":"soft grey, not hard black.","note":"Soft Summer's palette trades black for heathered grey and stone. Gentler contrast, same edge.","items":["02","06","08"]}
+]
