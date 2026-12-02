@@ -36,17 +36,19 @@ def allele(p):
         x = 70 + k * 293
         cards += (f"<div class=a style='left:{x}px;top:500px;width:273px;height:520px;background:#fff;border-radius:12px;overflow:hidden'>"
                   f"<img src='{photo(it['n'])}' style='width:100%;height:100%;object-fit:cover;object-position:center 30%'>"
-                  f"<div class=a style='left:12px;top:12px;background:#F6E9D6;color:#3a2a1a;font:700 26px DM;padding:6px 14px;border-radius:24px'>{E(it['off'])} off</div></div>"
+                  + ('' if p.get('pricefree') else f"<div class=a style='left:12px;top:12px;background:#F6E9D6;color:#3a2a1a;font:700 26px DM;padding:6px 14px;border-radius:24px'>{E(it['off'])} off</div>") + "</div>"
+                  + (f"<div class=a style='left:{x}px;top:1045px;width:273px;font:400 30px/1.2 DS;color:{fg}'>{E(it['brand'])}<br><span style='font:400 22px DM;opacity:.9'>{E(it['short'])}</span></div>" if p.get('pricefree') else
                   f"<div class=a style='left:{x}px;top:1040px;width:273px;white-space:nowrap'><span style='font:400 52px DS;color:{fg}'>${E(it['now'])}</span>"
                   f"<span style='font:400 26px DM;color:{fg};opacity:.75;text-decoration:line-through;margin-left:10px'>${E(it['was'])}</span></div>"
-                  f"<div class=a style='left:{x}px;top:1108px;width:273px;font:400 22px/1.25 DM;color:{fg};opacity:.9'>{E(it['brand'])} &middot; {E(it['short'])}</div>")
+                  f"<div class=a style='left:{x}px;top:1108px;width:273px;font:400 22px/1.25 DM;color:{fg};opacity:.9'>{E(it['brand'])} &middot; {E(it['short'])}</div>"))
     rets = sorted({it['retailer'] for it in items}); rt = ' and '.join(rets)
+    pf = p.get('pricefree')
     strip = ''.join(f"<div style='flex:1;background:{c}'></div>" for c in p['palette'])
     b = (f"<div class=a style='left:70px;top:72px;font:600 28px DM;letter-spacing:.14em;color:{fg};text-transform:uppercase'>Allele &middot; {E(p['season'])}</div>"
-         f"<div class=a style='right:70px;top:60px;background:#F6E9D6;color:#3a2a1a;font:700 28px DM;letter-spacing:.08em;padding:12px 26px;border-radius:40px'>ON SALE NOW</div>"
+         + ('' if pf else f"<div class=a style='right:70px;top:60px;background:#F6E9D6;color:#3a2a1a;font:700 28px DM;letter-spacing:.08em;padding:12px 26px;border-radius:40px'>ON SALE NOW</div>") +
          f"<div class=a data-fit style='left:70px;top:130px;width:860px;height:230px;font:400 96px/1.08 DS;color:{fg}'>{E(p['headline'])}</div>"
-         f"<div class=a data-fit style='left:70px;top:390px;width:860px;height:90px;font:400 31px/1.4 DM;color:{sub}'>{E(p['note'])}</div>" + cards +
-         f"<div class=a style='left:70px;top:1185px;font:400 23px DM;color:{fg};opacity:.85'>Prices at {E(rt)} on {E(D['date'])}, may change.</div>"
+         f"<div class=a data-fit style='left:70px;top:390px;width:860px;height:90px;font:400 31px/1.4 DM;color:{sub}'>{E(p['note'])}</div>" + cards
+         + ('' if pf else f"<div class=a style='left:70px;top:1185px;font:400 23px DM;color:{fg};opacity:.85'>Prices at {E(rt)} on {E(D['date'])}, may change.</div>") +
          f"<div class=a style='left:70px;top:1240px;width:860px;height:60px;display:flex;border-radius:8px;overflow:hidden;border:2px solid rgba(255,255,255,.25)'>{strip}</div>"
          f"<div class=a style='left:70px;top:1330px;font:600 32px DM;color:{fg}'>Shop the {E(p['season'])} edit &rarr;</div>"
          f"<div class=a style='left:70px;top:1410px;width:860px;font:400 21px/1.35 DM;color:{fg};opacity:.8'>#affiliate &middot; Allele may earn a commission from this link. Color inspiration, not a match guarantee.</div>")
