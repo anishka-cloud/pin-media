@@ -35,7 +35,7 @@ def allele(p):
     for k, it in enumerate(items):
         x = 70 + k * 293
         cards += (f"<div class=a style='left:{x}px;top:500px;width:273px;height:520px;background:#fff;border-radius:12px;overflow:hidden'>"
-                  f"<img src='{photo(it['n'])}' style='width:100%;height:100%;object-fit:cover;object-position:center 30%'>"
+                  f"<img src='{photo(it['n'])}' style='width:100%;height:100%;object-fit:{'contain' if it['n'] in p.get('contain',[]) else 'cover'};object-position:center 30%'>"
                   + ('' if p.get('pricefree') else f"<div class=a style='left:12px;top:12px;background:#F6E9D6;color:#3a2a1a;font:700 26px DM;padding:6px 14px;border-radius:24px'>{E(it['off'])} off</div>") + "</div>"
                   + (f"<div class=a style='left:{x}px;top:1045px;width:273px;font:400 30px/1.2 DS;color:{fg}'>{E(it['brand'])}<br><span style='font:400 22px DM;opacity:.9'>{E(it['short'])}</span></div>" if p.get('pricefree') else
                   f"<div class=a style='left:{x}px;top:1040px;width:273px;white-space:nowrap'><span style='font:400 52px DS;color:{fg}'>${E(it['now'])}</span>"

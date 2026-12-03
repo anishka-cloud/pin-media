@@ -1,0 +1,140 @@
+[
+ {
+  "id": "tne-01",
+  "type": "tne",
+  "n": "01",
+  "headline": "A long plaid coat with a brown collar",
+  "label": "Novelty trench",
+  "fit": "cover",
+  "pos": "30%"
+ },
+ {
+  "id": "tne-02",
+  "type": "tne",
+  "n": "02",
+  "headline": "The suede bomber worth waiting for",
+  "label": "The oversized suede bomber",
+  "fit": "cover",
+  "pos": "35%"
+ },
+ {
+  "id": "tne-03",
+  "type": "tne",
+  "n": "03",
+  "headline": "A worn-in leather jacket, minus the years",
+  "label": "Dara leather jacket",
+  "fit": "cover",
+  "pos": "40%"
+ },
+ {
+  "id": "tne-04",
+  "type": "tne",
+  "n": "04",
+  "headline": "Studs and suede, the western way",
+  "label": "Nirvana suede jacket",
+  "fit": "cover",
+  "pos": "40%"
+ },
+ {
+  "id": "tne-05",
+  "type": "tne",
+  "n": "05",
+  "headline": "Cowhide is the statement this winter",
+  "label": "Cowhide moto jacket",
+  "fit": "cover",
+  "pos": "40%"
+ },
+ {
+  "id": "tne-06",
+  "type": "tne",
+  "n": "06",
+  "headline": "The slouchy suede bag for every day",
+  "label": "Jean Rey suede shoulder bag",
+  "fit": "cover",
+  "pos": "50%"
+ },
+ {
+  "id": "tne-07",
+  "type": "tne",
+  "n": "07",
+  "headline": "Fringe on a heel, finally",
+  "label": "Greer suede fringe heel",
+  "fit": "cover",
+  "pos": "50%"
+ },
+ {
+  "id": "tne-08",
+  "type": "tne",
+  "n": "08",
+  "headline": "A studded mule for the jeans you own",
+  "label": "Pearson studded flat",
+  "fit": "cover",
+  "pos": "50%"
+ },
+ {
+  "id": "tne-09",
+  "type": "tne",
+  "n": "09",
+  "headline": "Woven flats, but make them winter",
+  "label": "Shira woven ballet flat",
+  "fit": "cover",
+  "pos": "50%"
+ },
+ {
+  "id": "allele-ta",
+  "type": "allele",
+  "season": "True Autumn",
+  "bg": "#7A3E12",
+  "palette": [
+   "#B5500B",
+   "#C4611E",
+   "#8B4513",
+   "#556B2F",
+   "#6B8E23",
+   "#B8860B",
+   "#8B3A1A",
+   "#4A5D23"
+  ],
+  "headline": "pecan suede, not black leather.",
+  "note": "True Autumn's palette trades flat black for pecan, cognac and warm brown. Same edge, warmer on warm skin.",
+  "items": [
+   "04",
+   "06",
+   "05"
+  ],
+  "contain": [
+   "06",
+   "07",
+   "08",
+   "09"
+  ]
+ },
+ {
+  "id": "allele-sa",
+  "type": "allele",
+  "season": "Soft Autumn",
+  "bg": "#7E6B4F",
+  "palette": [
+   "#C67C52",
+   "#B08968",
+   "#9B7F5C",
+   "#7A8C5C",
+   "#A89268",
+   "#8B6F47",
+   "#6B5D3F",
+   "#C4A574"
+  ],
+  "headline": "muted plaid, not hard black.",
+  "note": "Soft Autumn's palette swaps black for moss, chestnut and soft brown. Muted reads polished on you.",
+  "items": [
+   "01",
+   "08"
+  ],
+  "contain": [
+   "06",
+   "07",
+   "08",
+   "09"
+  ]
+ }
+]
