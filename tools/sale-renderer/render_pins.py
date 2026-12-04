@@ -33,7 +33,7 @@ def allele(p):
     items = [ALL[n] for n in p['items']]
     cards = ''
     for k, it in enumerate(items):
-        x = 70 + k * 293
+        x = 70 + k * 293 + (3 - len(items)) * 146
         cards += (f"<div class=a style='left:{x}px;top:500px;width:273px;height:520px;background:#fff;border-radius:12px;overflow:hidden'>"
                   f"<img src='{photo(it['n'])}' style='width:100%;height:100%;object-fit:{'contain' if it['n'] in p.get('contain',[]) else 'cover'};object-position:center 30%'>"
                   + ('' if p.get('pricefree') else f"<div class=a style='left:12px;top:12px;background:#F6E9D6;color:#3a2a1a;font:700 26px DM;padding:6px 14px;border-radius:24px'>{E(it['off'])} off</div>") + "</div>"
