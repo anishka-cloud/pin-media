@@ -1,0 +1,128 @@
+[
+ {
+  "id": "tne-01",
+  "type": "tne",
+  "n": "01",
+  "headline": "The honey bomber that goes with every pair of jeans.",
+  "label": "The Jude bomber jacket in honey",
+  "pos": "20%"
+ },
+ {
+  "id": "tne-02",
+  "type": "tne",
+  "n": "02",
+  "headline": "Chestnut suede flares, the 70s way to do winter.",
+  "label": "x REVOLVE Robin suede pants",
+  "pos": "30%"
+ },
+ {
+  "id": "tne-03",
+  "type": "tne",
+  "n": "03",
+  "headline": "A studded leather jacket over a plain tee, done.",
+  "label": "Studded jacket in vintage brown",
+  "pos": "20%"
+ },
+ {
+  "id": "tne-04",
+  "type": "tne",
+  "n": "04",
+  "headline": "Cabernet leather is the new black jacket.",
+  "label": "Bex shrunken jacket in cabernet",
+  "pos": "20%"
+ },
+ {
+  "id": "tne-05",
+  "type": "tne",
+  "n": "05",
+  "headline": "A teddy jacket that looks expensive.",
+  "label": "Bradlee jacket in beige",
+  "pos": "20%"
+ },
+ {
+  "id": "tne-06",
+  "type": "tne",
+  "n": "06",
+  "headline": "The tall tan boot for jeans all winter.",
+  "label": "Blaze pull-on boot in vintage tan",
+  "fit": "contain",
+  "pos": "50%"
+ },
+ {
+  "id": "tne-07",
+  "type": "tne",
+  "n": "07",
+  "headline": "A black lace midi for winter nights out.",
+  "label": "Annie lace midi skirt in black",
+  "pos": "30%"
+ },
+ {
+  "id": "allele-ta",
+  "type": "allele",
+  "season": "True Autumn",
+  "bg": "#7A3E12",
+  "palette": [
+   "#B5500B",
+   "#C4611E",
+   "#8B4513",
+   "#556B2F",
+   "#6B8E23",
+   "#B8860B",
+   "#8B3A1A",
+   "#4A5D23"
+  ],
+  "headline": "chestnut suede, not black denim.",
+  "note": "True Autumn wears warm, earthy texture best: honey, chestnut and rust read rich instead of harsh.",
+  "items": [
+   "01",
+   "02"
+  ]
+ },
+ {
+  "id": "allele-sa",
+  "type": "allele",
+  "season": "Soft Autumn",
+  "bg": "#7E6B4F",
+  "palette": [
+   "#C67C52",
+   "#B08968",
+   "#9B7F5C",
+   "#7A8C5C",
+   "#A89268",
+   "#8B6F47",
+   "#6B5D3F",
+   "#C4A574"
+  ],
+  "headline": "oat teddy, not stark white.",
+  "note": "Soft Autumn looks best in muted warm neutrals: oat, biscuit and tan leather instead of bright white.",
+  "items": [
+   "05",
+   "06"
+  ],
+  "contain": [
+   "06"
+  ]
+ },
+ {
+  "id": "allele-dw",
+  "type": "allele",
+  "season": "Dark Winter",
+  "bg": "#1E1A26",
+  "palette": [
+   "#0B0B0F",
+   "#3B0A1E",
+   "#6B1530",
+   "#0F3D3E",
+   "#2E2A4F",
+   "#7A1F3D",
+   "#ECE8EE",
+   "#4A4A52"
+  ],
+  "headline": "cabernet leather, not camel.",
+  "note": "Dark Winter's palette wants depth: cabernet, black lace and cool contrast over soft camel.",
+  "items": [
+   "04",
+   "07"
+  ]
+ }
+]

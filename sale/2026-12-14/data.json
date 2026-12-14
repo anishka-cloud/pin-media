@@ -1,0 +1,89 @@
+{
+ "date": "Dec 14",
+ "items": [
+  {
+   "n": "01",
+   "brand": "Nakedvice",
+   "name": "The Jude bomber jacket",
+   "now": "146",
+   "was": "280",
+   "off": "48%",
+   "retailer": "Revolve",
+   "fine": "honey",
+   "short": "Honey bomber",
+   "link": "p-120078288"
+  },
+  {
+   "n": "02",
+   "brand": "Amanda Uprichard",
+   "name": "x REVOLVE Robin suede pants",
+   "now": "116",
+   "was": "193",
+   "off": "40%",
+   "retailer": "Revolve",
+   "fine": "chestnut",
+   "short": "Suede flares",
+   "link": "p-120078508"
+  },
+  {
+   "n": "03",
+   "brand": "Understated Leather",
+   "name": "Studded jacket",
+   "now": "341",
+   "was": "486",
+   "off": "30%",
+   "retailer": "Revolve",
+   "fine": "vintage brown",
+   "short": "Studded leather",
+   "link": "p-120078690"
+  },
+  {
+   "n": "04",
+   "brand": "PISTOLA",
+   "name": "Bex shrunken jacket",
+   "now": "175",
+   "was": "268",
+   "off": "35%",
+   "retailer": "Revolve",
+   "fine": "cabernet",
+   "short": "Cabernet jacket",
+   "link": "p-120078822"
+  },
+  {
+   "n": "05",
+   "brand": "Tularosa",
+   "name": "Bradlee jacket",
+   "now": "109",
+   "was": "198",
+   "off": "45%",
+   "retailer": "Revolve",
+   "fine": "beige",
+   "short": "Teddy jacket",
+   "link": "p-120079352"
+  },
+  {
+   "n": "06",
+   "brand": "Free People",
+   "name": "Blaze pull-on boot",
+   "now": "218",
+   "was": "298",
+   "off": "27%",
+   "retailer": "Revolve",
+   "fine": "vintage tan",
+   "short": "Tall tan boot",
+   "link": "p-120079235"
+  },
+  {
+   "n": "07",
+   "brand": "Mother of All",
+   "name": "Annie lace midi skirt",
+   "now": "187",
+   "was": "220",
+   "off": "15%",
+   "retailer": "Revolve",
+   "fine": "black",
+   "short": "Lace midi",
+   "link": "p-120078977"
+  }
+ ]
+}
