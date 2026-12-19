@@ -1,11 +1,136 @@
 [
- {"id":"tne-01","type":"tne","n":"01","headline":"The faux fur coat that makes jeans look planned","label":"Long faux fur coat","fit":"contain","pos":"50%"},
- {"id":"tne-10","type":"tne","n":"10","headline":"Cowhide is the one loud piece","label":"x Revolve cowhide moto jacket","fit":"contain","pos":"50%"},
- {"id":"tne-05","type":"tne","n":"05","headline":"A big brown tote that goes with everything","label":"Leather tote bag","fit":"contain","pos":"50%"},
- {"id":"tne-06","type":"tne","n":"06","headline":"Brown suede boots for every pair of jeans","label":"Suede sock boots","fit":"contain","pos":"50%"},
- {"id":"tne-04","type":"tne","n":"04","headline":"Tweed with frayed edges, not the prim kind","label":"Raw-edge tweed jacket","fit":"contain","pos":"50%"},
- {"id":"tne-11","type":"tne","n":"11","headline":"A taupe slingback that dresses up denim","label":"G63 suede slingback pump","fit":"contain","pos":"50%"},
- {"id":"allele-ta","type":"allele","season":"True Autumn","bg":"#7A3E12","palette":["#B5500B","#C4611E","#8B4513","#556B2F","#6B8E23","#B8860B","#8B3A1A","#4A5D23"],"headline":"chocolate faux fur, not black wool.","note":"True Autumn wears warm, deep browns and real gold best: they read rich where black reads harsh.","items":["01","09","07"],"contain":["01","09","07"]},
- {"id":"allele-sa","type":"allele","season":"Soft Autumn","bg":"#7E6B4F","palette":["#C67C52","#B08968","#9B7F5C","#7A8C5C","#A89268","#8B6F47","#6B5D3F","#C4A574"],"headline":"tan leather, not black leather.","note":"Soft Autumn looks best in muted warm neutrals: tan, taupe and soft brown tweed instead of stark black.","items":["02","11","04"],"contain":["02","11","04"]},
- {"id":"allele-dw","type":"allele","season":"Dark Winter","bg":"#1E1A26","palette":["#0B0B0F","#3B0A1E","#6B1530","#0F3D3E","#2E2A4F","#7A1F3D","#ECE8EE","#4A4A52"],"headline":"a burgundy trench, not beige.","note":"Dark Winter's palette wants depth: burgundy and glossy black over washed-out beige.","items":["03","08"],"contain":["03","08"]}
+ {
+  "id": "tne-10",
+  "type": "tne",
+  "n": "10",
+  "headline": "Cowhide is the one loud piece",
+  "label": "x Revolve cowhide moto jacket",
+  "fit": "contain",
+  "pos": "50%"
+ },
+ {
+  "id": "tne-05",
+  "type": "tne",
+  "n": "05",
+  "headline": "A big brown tote that goes with everything",
+  "label": "Leather tote bag",
+  "fit": "contain",
+  "pos": "50%"
+ },
+ {
+  "id": "tne-06",
+  "type": "tne",
+  "n": "06",
+  "headline": "Brown suede boots for every pair of jeans",
+  "label": "Suede sock boots",
+  "fit": "contain",
+  "pos": "50%"
+ },
+ {
+  "id": "tne-04",
+  "type": "tne",
+  "n": "04",
+  "headline": "Tweed with frayed edges, not the prim kind",
+  "label": "Raw-edge tweed jacket",
+  "fit": "contain",
+  "pos": "50%"
+ },
+ {
+  "id": "tne-11",
+  "type": "tne",
+  "n": "11",
+  "headline": "A taupe slingback that dresses up denim",
+  "label": "G63 suede slingback pump",
+  "fit": "contain",
+  "pos": "50%"
+ },
+ {
+  "id": "allele-ta",
+  "type": "allele",
+  "season": "True Autumn",
+  "bg": "#7A3E12",
+  "palette": [
+   "#B5500B",
+   "#C4611E",
+   "#8B4513",
+   "#556B2F",
+   "#6B8E23",
+   "#B8860B",
+   "#8B3A1A",
+   "#4A5D23"
+  ],
+  "headline": "chocolate leather, not black.",
+  "note": "True Autumn wears warm, deep browns and real gold best: they read rich where black reads harsh.",
+  "items": [
+   "09",
+   "07"
+  ],
+  "contain": [
+   "09",
+   "07"
+  ]
+ },
+ {
+  "id": "allele-sa",
+  "type": "allele",
+  "season": "Soft Autumn",
+  "bg": "#7E6B4F",
+  "palette": [
+   "#C67C52",
+   "#B08968",
+   "#9B7F5C",
+   "#7A8C5C",
+   "#A89268",
+   "#8B6F47",
+   "#6B5D3F",
+   "#C4A574"
+  ],
+  "headline": "tan leather, not black leather.",
+  "note": "Soft Autumn looks best in muted warm neutrals: tan, taupe and soft brown tweed instead of stark black.",
+  "items": [
+   "02",
+   "11",
+   "04"
+  ],
+  "contain": [
+   "02",
+   "11",
+   "04"
+  ]
+ },
+ {
+  "id": "allele-dw",
+  "type": "allele",
+  "season": "Dark Winter",
+  "bg": "#1E1A26",
+  "palette": [
+   "#0B0B0F",
+   "#3B0A1E",
+   "#6B1530",
+   "#0F3D3E",
+   "#2E2A4F",
+   "#7A1F3D",
+   "#ECE8EE",
+   "#4A4A52"
+  ],
+  "headline": "a burgundy trench, not beige.",
+  "note": "Dark Winter's palette wants depth: burgundy and glossy black over washed-out beige.",
+  "items": [
+   "03",
+   "08"
+  ],
+  "contain": [
+   "03",
+   "08"
+  ]
+ },
+ {
+  "id": "tne-03",
+  "type": "tne",
+  "n": "03",
+  "headline": "A burgundy trench instead of another beige one",
+  "label": "Short trench coat",
+  "fit": "contain",
+  "pos": "50%"
+ }
 ]
